@@ -10,7 +10,7 @@ Everything runs on real Claude, so you need an API key. **Ask the author for the
 privately, never committed. It works for 7 days and sits in a Claude Console workspace with a spend limit.
 
 ```bash
-git clone https://github.com/anirudhyadav-ai-a/JAGGAERConcierge.git && cd JAGGAERConcierge
+git clone https://github.com/anirudhyadav-ai-a/Concierge.git && cd Concierge
 python3 -m venv .venv && source .venv/bin/activate
 make install frontend-install         # Python packages + React packages (needs Node.js 20+)
 cp .env.example .env                  # then paste the key after ANTHROPIC_API_KEY=
@@ -38,7 +38,7 @@ $0.01–0.05; see [docs/cost.md](docs/cost.md). The test suite (`make test`) nee
 ## Quickstart
 
 ```bash
-git clone <this repo> && cd JAGGAERConcierge
+git clone <this repo> && cd Concierge
 python3 -m pip install -r requirements.txt     # Python 3.11+
 cp .env.example .env                           # put your Claude API key in it
 python3 demo.py                                # runs the scenarios on Claude
