@@ -10,8 +10,8 @@
 ## 1. Install and add your key
 
 ```bash
-git clone https://github.com/anirudhyadav-ai-a/JAGGAERConcierge.git
-cd JAGGAERConcierge
+git clone https://github.com/anirudhyadav-ai-a/Concierge.git
+cd Concierge
 python3 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
